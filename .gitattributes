@@ -1,0 +1,7 @@
+# Keep LF everywhere: sources are built inside Linux containers.
+* text=auto eol=lf
+
+# Generated/vendored files: exclude from GitHub Linguist language stats.
+bpf/include/** linguist-vendored
+**/*_bpfel.go linguist-generated
+**/*_bpfel.o binary linguist-generated

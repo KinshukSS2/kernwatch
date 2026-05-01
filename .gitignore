@@ -1,0 +1,28 @@
+# Binaries
+/kernwatch
+/dist/
+*.test
+*.out
+
+# Generated BPF objects and bindings (cells/**/*_bpfel.{go,o}, internal/fdowner/) are committed
+# on purpose: `go build` then works without clang.
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+
+# Local notes
+examples/
+/test/vm/out/
+
+# Secrets
+.env
+
+# Local rootkit-testing lab (VM scripts, samples, results)
+/experiments/
